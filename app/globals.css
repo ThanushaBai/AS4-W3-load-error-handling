@@ -24,3 +24,10 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.banner-bg {
+  background-image: url('/bg.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
